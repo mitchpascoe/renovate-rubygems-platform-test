@@ -44,7 +44,7 @@ DEPENDENCIES
   nokogiri
 
 RUBY VERSION
-  ruby 4.0.0
+  ruby 4.0.10
 
 BUNDLED WITH
   4.0.3
